@@ -1,8 +1,10 @@
 # PC Display on N3
 
-This local build is for bench evaluation on Goggles N3 firmware 01.00.0900
-only. The public release manifest remains unchanged. The bridge can hide
-the UI while a stream is active. Keep the aircraft off.
+This local build lists the two Goggles N3 firmware versions supported by
+tinkerglass, 01.00.0900 and 01.00.1500; the bench evaluation steps below are
+for 01.00.0900 and no N3 hardware has been tested yet (01.00.1500 has passed
+the static check only). The public release manifest remains unchanged. The
+bridge can hide the UI while a stream is active. Keep the aircraft off.
 
 ## Local validation
 

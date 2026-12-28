@@ -5,14 +5,14 @@ import { resolve } from "node:path";
 const root = resolve(import.meta.dirname, "..");
 const dir = resolve(root, "out/n3-alpha");
 const manifest = JSON.parse(readFileSync(resolve(root, "mod.json"), "utf8"));
-manifest.platforms = { zv300: "1.0.900" };
+manifest.platforms = { zv300: "1.0.900 || 1.0.1500" };
 manifest.version += "-n3.alpha.1";
 manifest.maturity = "alpha";
 manifest.default = false;
 // The release screenshots show the Goggles 3 and are not staged below.
 delete manifest.images;
 manifest.name = "PC Display (N3 alpha)";
-manifest.summary = "USB monitor bench test for Goggles N3 firmware 01.00.0900.";
+manifest.summary = "USB monitor bench test for Goggles N3 firmware 01.00.0900 and 01.00.1500; 01.00.0900 is the current bench target.";
 manifest.description = "Experimental. The bridge can hide the goggles UI while streaming. Keep the aircraft off. Hardware decoding, head tracking and UI recovery remain unverified.";
 mkdirSync(dir, { recursive: true });
 for (const file of ["bridge", "web", "eyepiece-rpc.proto", ...manifest.assets])
